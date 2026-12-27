@@ -42,6 +42,14 @@ Write 8 frequently asked questions and honest answers for [product name], coveri
 
 Review this product description like a first-time buyer: [paste description]. Tell me what is unclear, what is missing, and give me a clearer rewritten version.
 
+## 11. Validation interviews
+
+I want to check whether [product idea] is worth building for [audience]. Write 10 open-ended customer interview questions that explore how they handle [problem] today, what they have already tried, and what a good outcome would look like. Avoid leading questions and do not mention my product until the last question. After the questions, tell me which answers would be a sign to build it and which would be a sign to change or drop the idea.
+
+## 12. Benefit-focused rewrite
+
+Rewrite this product description so it focuses on what the buyer can do with [product name], not just its features: [paste description]. Keep every fact accurate, do not invent results, testimonials, or guarantees, and flag any claim in the original that sounds exaggerated. Give me one clear version under 150 words, plus a shorter two-sentence version.
+
 ## Free pack
 
 Get the free prompt pack here: https://anupchouhan.gumroad.com/l/10-free-chatgpt-prompts
